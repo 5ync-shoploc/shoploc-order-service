@@ -13,7 +13,8 @@ public record MerchantOrderDetailResponse(
         @Schema(example = "1") Long orderId,
         Instant orderDate,
         OrderStatus status,
-        @Schema(description = "Identifiant Keycloak du client") String clientId,
+        String clientId,
+        String clientName,
         List<OrderItemResponse> items,
         @Schema(example = "27.00") BigDecimal totalAmount
 ) {

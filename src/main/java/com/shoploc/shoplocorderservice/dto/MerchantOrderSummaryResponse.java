@@ -17,8 +17,9 @@ public record MerchantOrderSummaryResponse(
         @Schema(example = "1") Long orderId,
         Instant orderDate,
         OrderStatus status,
-        @Schema(description = "Identifiant Keycloak du client") String clientId,
-        @Schema(example = "3") Integer itemCount,
-        @Schema(example = "27.00") BigDecimal totalAmount
+        String clientId,
+        String clientName,
+        Integer itemCount,
+        BigDecimal totalAmount
 ) {
 }
